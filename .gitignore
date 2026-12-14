@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Patient data and imaging files - keep them out of the repository
+data/
+*.nii
+*.nii.gz
+*.dcm
+*.nrrd
+*.mha
+
+# Generated outputs
+*.log
+*.pkl
+*.png
+model_results.csv
+interpretable_results.csv
+brain_tumor_analysis_report.xlsx
